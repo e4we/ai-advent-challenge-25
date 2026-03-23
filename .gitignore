@@ -1,0 +1,28 @@
+# Binaries
+*.exe
+*.dll
+ragchat
+
+# Database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# User data
+rag-index-src/*
+!rag-index-src/.gitkeep
+
+# Local config
+config.local.yaml
+
+# claude
+/.claude
